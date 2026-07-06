@@ -1,0 +1,50 @@
+clip,类别,REF,HYP,说明
+clip_22,专有名词误识别,layton,leiton,英语姓氏，无固定法语拼写规范，模型依音近输出近似拼写
+clip_20,专有名词误识别,aristote,aristate,常见历史人名，误判集中在词尾非重读元音
+clip_16,专有名词误识别,cuomo,kouomo,外语姓氏音节结构少见，模型插入音节以贴合法语拼写习惯
+clip_10,专有名词误识别,machu picchu,matchu pitu,西班牙语地名，第二次出现的塞擦音被简化为塞音，识别不稳定
+clip_11,专有名词误识别,fichte,fisht,德语姓氏含法语音系中不存在的软颚擦音，被替换为近似音
+clip_11,专有名词误识别,schlegel,schlägel,德语姓氏被识别为拼写相近的另一个真实德语词
+clip_25,专有名词误识别,han,an,法语音系无/h/音位，含h外来专名与去h形式发音完全相同，声学上不可分辨
+clip_25,专有名词误识别,jin,gine,汉语拼音专名按法语正字法规则误读，属跨语言过度归化
+clip_02,专有名词误识别,dunlap broadsides,don la  brotsides,未登录英语专名词组，音流被重新切分为无关法语片段（同时涉及词边界重划，归类依据为根本原因是专名未登录）
+clip_05,生僻词/术语误识别,rossby,rose billes,未登录天文学术语，被拆分替换为发音相近的常见词组合（同时涉及词边界重划，归类依据为根本原因是术语未登录）
+clip_11,生僻词/术语误识别,déterminisme,tétaminisme,低频学术词汇，声学模型在音节层面连续偏移
+clip_27,生僻词/术语误识别,blocus,burqus,特定语域（历史/军事）词汇覆盖不足导致的音节偏移
+clip_26,生僻词/术语误识别,rachis (×2),rachie,同一未登录词在句中两次误判且模式一致，提示为词表外词
+clip_24,生僻词/术语误识别,civitas / civis,civilitas / molatin civilis,拉丁语借词误判，叠加前文词边界丢失问题
+clip_15,生僻词/术语误识别,boda-boda moto taxi,boudas boudas bautotaxies,区域性斯瓦希里语借词，训练语料覆盖不足
+clip_17,语素切分/联诵错误,quiconque,qui conque,低频代词被拆分为两个高频同音词，语言模型偏好高频切分
+clip_17,语素切分/联诵错误,franchit des cols,franchies d'école,词边界偏移引发词性同步改变
+clip_11,语素切分/联诵错误,d'écrivains tels que,décrivain t'accueillent,连续多词边界重划，语言模型先验弱时声学局部相似主导输出
+clip_14,语素切分/联诵错误,énergie,l'énergie,省音成分被多加，可能与前文重复词汇的预测偏差有关
+clip_24,语素切分/联诵错误,mot latin,molatin,法语短语重音落在末端，词内部无重音，词间缺乏声学分界
+clip_13,语素切分/联诵错误,des cris / des...grondements,décrits / dégrondement,复数标记词与后续名词的连读边界反复误判
+clip_29,语素切分/联诵错误,de type alpin,de tipalpa,词边界持续误判导致部分内容词完全脱落
+clip_02,性数一致性错误,connus,connues,阳性复数误判为阴性复数，发音完全相同
+clip_09,性数一致性错误,leurs recherches,leur recherche,复数词尾不发音，语法数信息未编码进语音信号
+clip_18,性数一致性错误,nombreux,nombreuses,阳性误判为阴性，性别标记依赖连读显现
+clip_25,性数一致性错误,provinces divisées,province divisé,复数阴性与单数阳性发音链完全相同，属语法信息声学缺失
+clip_26,性数一致性错误,dinosaure / montrent,dinosaures / montre,同句中单复数误判方向相反，说明判断逐处独立、并不稳定
+clip_30,性数一致性错误,les routes,la route,复数误判为单数，与上述性数标记规律一致
+clip_17,性数一致性错误,températures glaciales,température glacial,名词与形容词一致性标记同时改变，误判沿修饰关系连锁传递
+clip_29,性数一致性错误,pratiquent,pratique,动词复数词尾-ent不发音，是法语变位中最典型的哑音词尾
+clip_09,虚词同音混淆,le,du,高频单音节虚词间混淆，声学区分度有限
+clip_12,虚词同音混淆,au / des,du / de,介词/冠词缩合形式混淆，依赖语言模型而非声学证据
+clip_18,虚词同音混淆,ou,au,连词与介词元音发音位置接近，非重读时区分度降低
+clip_20,虚词同音混淆,ou / du,en / de,同句两处虚词误判，提示局部语言模型预测偏差
+clip_21,虚词同音混淆,la,leur,限定词误判，可能与上下文所有关系推断错误有关
+clip_25,虚词同音混淆,est,et,系动词与连词元音开口度接近，且est很少重读，声学区分度降低
+clip_29,虚词同音混淆,ces,ses,指示与物主限定词发音完全相同，区分完全依赖书面语法关系
+clip_01,数字格式差异,cinq,5,拼写数字与阿拉伯数字读音一致，属书写风格差异，非听辨错误
+clip_10,数字格式差异,trente pour cent,30%,同上，且参考文本自身数字书写规范不统一
+clip_12,数字格式差异,35 mm,35mm,仅空格差异，最轻微的格式不一致
+clip_12,拼写/正字法差异（非听辨错误）,pellicule,pelicule,缺失重音符号，发音完全相同，非听辨错误
+clip_29,拼写/正字法差异（非听辨错误）,bottes,botts,缺失重音符号，发音完全相同，非听辨错误
+clip_12,实词近音替代（声学混淆）,répandu,répondu,中间元音细微差异导致的真实词替换
+clip_19,实词近音替代（声学混淆）,pellicule,pédicule,同一词在不同语境下被误判为不同结果，误判并非固定模式
+clip_27,实词近音替代（声学混淆）,avérée,avirée,中间元音替换，未形成有实际意义的替代词
+clip_24,实词近音替代（声学混淆）,ville-état,vil-état,复合词前半部分词尾辅音丛简化，或与连读弱化有关
+clip_29,实词近音替代（声学混淆）,randonnée,rendue,发音有一定相似性但不完全相同，较难归因的近似替代
+clip_06,实词近音替代（声学混淆）,hostile,vestil,常见词误判为无意义词，原因不完全明确，建议结合音频复核
+clip_27,语义关联但非近音（疑似语言模型驱动）,bien,même,发音差异明显（/bjɛ̃/对/mɛm/），不满足近音替代定义；质量核查后由"拼写变体/实词近音替代"重新归类于此

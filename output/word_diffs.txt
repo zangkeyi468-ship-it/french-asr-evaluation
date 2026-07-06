@@ -1,0 +1,129 @@
+=== clip_01.wav (short) WER=0.1667 ===
+  [substitute] REF: 'cinq défaites'  ->  HYP: '5 défaits'
+
+=== clip_02.wav (short) WER=0.2105 ===
+  [substitute] REF: 'connus'  ->  HYP: 'connues'
+  [insert   ] REF: ''  ->  HYP: 'don'
+  [substitute] REF: 'dunlap broadsides'  ->  HYP: 'la brotsides'
+
+=== clip_05.wav (short) WER=0.1667 ===
+  [delete   ] REF: 'en'  ->  HYP: ''
+  [insert   ] REF: ''  ->  HYP: 'rose'
+  [substitute] REF: 'rossby'  ->  HYP: 'billes'
+
+=== clip_06.wav (short) WER=0.0667 ===
+  [substitute] REF: 'hostile'  ->  HYP: 'vestil'
+
+=== clip_07.wav (short) WER=0.1053 ===
+  [substitute] REF: 'arabe'  ->  HYP: 'arabe-cafricain'
+  [delete   ] REF: 'qu'africain'  ->  HYP: ''
+
+=== clip_09.wav (short) WER=0.1875 ===
+  [substitute] REF: 'le'  ->  HYP: 'du'
+  [substitute] REF: 'leurs recherches'  ->  HYP: 'leur recherche'
+
+=== clip_10.wav (short) WER=0.3333 ===
+  [substitute] REF: 'trente'  ->  HYP: '30%'
+  [delete   ] REF: 'pour cent'  ->  HYP: ''
+  [substitute] REF: 'machu picchu'  ->  HYP: 'matchu pitu'
+  [delete   ] REF: 'et'  ->  HYP: ''
+
+=== clip_11.wav (medium) WER=0.3529 ===
+  [substitute] REF: 'déterminisme'  ->  HYP: 'tétaminisme'
+  [substitute] REF: 'd'écrivains tels'  ->  HYP: 'décrivain t'accueillent'
+  [delete   ] REF: 'que'  ->  HYP: ''
+  [substitute] REF: 'fichte'  ->  HYP: 'fisht'
+  [substitute] REF: 'schlegel'  ->  HYP: 'schlägel'
+
+=== clip_12.wav (medium) WER=0.1935 ===
+  [substitute] REF: 'au'  ->  HYP: 'du'
+  [substitute] REF: '35'  ->  HYP: '35mm'
+  [delete   ] REF: 'mm'  ->  HYP: ''
+  [substitute] REF: 'pellicule'  ->  HYP: 'pelicule'
+  [substitute] REF: 'répandu'  ->  HYP: 'répondu'
+  [substitute] REF: 'des'  ->  HYP: 'de'
+
+=== clip_13.wav (medium) WER=0.1538 ===
+  [substitute] REF: 'des'  ->  HYP: 'décrits'
+  [delete   ] REF: 'cris'  ->  HYP: ''
+  [substitute] REF: 'des'  ->  HYP: 'dégrondement'
+  [delete   ] REF: 'grondements'  ->  HYP: ''
+
+=== clip_14.wav (medium) WER=0.0417 ===
+  [substitute] REF: 'énergie'  ->  HYP: 'l'énergie'
+
+=== clip_15.wav (medium) WER=0.16 ===
+  [substitute] REF: 'boda-boda moto taxi'  ->  HYP: 'boudas boudas bautotaxies'
+  [insert   ] REF: ''  ->  HYP: 'le'
+
+=== clip_16.wav (medium) WER=0.0312 ===
+  [substitute] REF: 'cuomo'  ->  HYP: 'kouomo'
+
+=== clip_17.wav (medium) WER=0.2593 ===
+  [insert   ] REF: ''  ->  HYP: 'qui'
+  [substitute] REF: 'quiconque'  ->  HYP: 'conque'
+  [substitute] REF: 'franchit des'  ->  HYP: 'franchies d'école'
+  [delete   ] REF: 'cols'  ->  HYP: ''
+  [substitute] REF: 'températures glaciales'  ->  HYP: 'température glacial'
+
+=== clip_18.wav (medium) WER=0.0952 ===
+  [substitute] REF: 'ou'  ->  HYP: 'au'
+  [substitute] REF: 'nombreux'  ->  HYP: 'nombreuses'
+
+=== clip_19.wav (medium) WER=0.0323 ===
+  [substitute] REF: 'pellicule'  ->  HYP: 'pédicule'
+
+=== clip_20.wav (medium) WER=0.1724 ===
+  [substitute] REF: 'aristote'  ->  HYP: 'aristate'
+  [substitute] REF: 'ou'  ->  HYP: 'en'
+  [insert   ] REF: ''  ->  HYP: 's'agit'
+  [substitute] REF: 's'agissait'  ->  HYP: 'c'est'
+  [substitute] REF: 'du'  ->  HYP: 'de'
+
+=== clip_21.wav (long) WER=0.1923 ===
+  [substitute] REF: 'la'  ->  HYP: 'leur'
+  [insert   ] REF: ''  ->  HYP: 'de'
+  [substitute] REF: 'd'en'  ->  HYP: 'ne'
+  [substitute] REF: 'qu''  ->  HYP: 'qu'une'
+  [delete   ] REF: 'une'  ->  HYP: ''
+
+=== clip_22.wav (long) WER=0.0278 ===
+  [substitute] REF: 'layton'  ->  HYP: 'leiton'
+
+=== clip_24.wav (long) WER=0.1633 ===
+  [substitute] REF: 'mot'  ->  HYP: 'molatin'
+  [delete   ] REF: 'latin'  ->  HYP: ''
+  [substitute] REF: 'aux mots latins'  ->  HYP: 'au molatin civilis'
+  [delete   ] REF: 'civis'  ->  HYP: ''
+  [substitute] REF: 'civitas'  ->  HYP: 'civilitas'
+  [substitute] REF: 'ville-état'  ->  HYP: 'vil-état'
+
+=== clip_25.wav (long) WER=0.1282 ===
+  [substitute] REF: 'provinces divisées'  ->  HYP: 'province divisé'
+  [substitute] REF: 'est'  ->  HYP: 'et'
+  [substitute] REF: 'han'  ->  HYP: 'an'
+  [substitute] REF: 'jin'  ->  HYP: 'gine'
+
+=== clip_26.wav (long) WER=0.1087 ===
+  [substitute] REF: 'dinosaure'  ->  HYP: 'dinosaures'
+  [substitute] REF: 'rachis'  ->  HYP: 'rachie'
+  [substitute] REF: 'montrent'  ->  HYP: 'montre'
+  [substitute] REF: 'rachis était'  ->  HYP: 'rachie est'
+
+=== clip_27.wav (long) WER=0.1212 ===
+  [substitute] REF: 'avérée'  ->  HYP: 'avirée'
+  [substitute] REF: 'bien'  ->  HYP: 'même'
+  [substitute] REF: 'blocus ait'  ->  HYP: 'burqus avait'
+
+=== clip_29.wav (long) WER=0.2105 ===
+  [insert   ] REF: ''  ->  HYP: 'la'
+  [substitute] REF: 'randonnée'  ->  HYP: 'rendue'
+  [substitute] REF: 'type'  ->  HYP: 'tipalpa'
+  [delete   ] REF: 'alpin'  ->  HYP: ''
+  [substitute] REF: 'ces'  ->  HYP: 'ses'
+  [substitute] REF: 'pratiquent'  ->  HYP: 'pratique'
+  [delete   ] REF: 'et'  ->  HYP: ''
+  [substitute] REF: 'bottes'  ->  HYP: 'botts'
+
+=== clip_30.wav (long) WER=0.0556 ===
+  [substitute] REF: 'les routes'  ->  HYP: 'la route'
